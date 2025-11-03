@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Amsterdam Election Map</title>
+
+        <!-- Leaflet CSS -->
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+            integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+            crossorigin=""
+        />
+
+        <!-- Leaflet JS -->
+        <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""
+        ></script>
+
+        <!-- SheetJS (xlsx) -->
+        <script src="https://unpkg.com/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                font-family: Arial, sans-serif;
+            }
+
+            #map {
+                width: 100%;
+                height: 100vh;
+            }
+
+            .info {
+                padding: 6px 8px;
+                font:
+                    14px/16px Arial,
+                    Helvetica,
+                    sans-serif;
+                background: white;
+                background: rgba(255, 255, 255, 0.8);
+                box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+                border-radius: 5px;
+            }
+
+            .info h4 {
+                margin: 0 0 5px;
+                color: #777;
+            }
+
+            .leaflet-control-info-button {
+                background: white;
+                width: 30px;
+                height: 30px;
+                border: 2px solid rgba(0, 0, 0, 0.2);
+                border-radius: 4px;
+                cursor: pointer;
+                text-align: center;
+                line-height: 26px;
+                font-size: 18px;
+                font-weight: bold;
+                color: #333;
+            }
+
+            .leaflet-control-info-button:hover {
+                background-color: #f4f4f4;
+            }
+
+            .info-sources {
+                max-width: 400px;
+            }
+
+            .info-sources h4 {
+                margin: 0 0 10px;
+                color: #333;
+                font-size: 16px;
+            }
+
+            .info-sources h5 {
+                margin: 15px 0 5px;
+                color: #555;
+                font-size: 13px;
+                font-weight: bold;
+            }
+
+            .info-sources a {
+                color: #0066cc;
+                text-decoration: none;
+                font-size: 12px;
+                word-break: break-all;
+                display: block;
+                margin: 5px 0;
+            }
+
+            .info-sources a:hover {
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="map"></div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
