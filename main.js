@@ -60,7 +60,7 @@ const sourcesControl = new L.Control.Sources({ position: "topright" });
 
 // Party colors from Wikipedia
 const partyColors = {
-  "GROENLINKS / Partij van de Arbeid (PvdA)": "rgb(91, 196, 34)", // GL color
+  "GROENLINKS / Partij van de Arbeid (PvdA)": "#DF111A",
   D66: "rgb(0, 174, 65)",
   VVD: "rgb(10, 44, 202)",
   DENK: "rgb(0, 183, 178)",
