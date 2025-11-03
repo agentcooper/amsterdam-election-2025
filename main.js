@@ -240,6 +240,12 @@ Promise.all([
 
         layer.bindPopup(popupContent, { maxWidth: 300 });
 
+        // Add tooltip with neighborhood name
+        layer.bindTooltip(props.Wijk, {
+          permanent: false,
+          direction: "auto",
+        });
+
         // Highlight on hover
         layer.on({
           mouseover: highlightFeature,

@@ -99,6 +99,14 @@
             .info-sources a:hover {
                 text-decoration: underline;
             }
+
+            /* Remove arrow from tooltips */
+            .leaflet-tooltip-left::before,
+            .leaflet-tooltip-right::before,
+            .leaflet-tooltip-top::before,
+            .leaflet-tooltip-bottom::before {
+                display: none;
+            }
         </style>
     </head>
     <body>
